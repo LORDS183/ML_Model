@@ -1,6 +1,6 @@
 # Predicting Endurance Capacity in the Heat from Pre-Exercise Physiological Data
 
-### A Machine Learning Research Project Based on Naito et al. (2024)
+### A Machine Learning Research Project Based on Naito et al. (2025)
 **Journal of Physiological Anthropology (2024) 43:30**  
 *Paper Title:* "Elevated core temperature in addition to mental fatigue impairs aerobic exercise capacity in highly trained athletes in the heat."
 
